@@ -1,0 +1,34 @@
+@use "./../base/mixin" as mixin;
+.list{
+    padding-top: 80px;
+    .list__title-row{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        @include mixin.screenSize(mob)
+        {
+            grid-template-columns: repeat(1, 1fr);
+            
+        }
+        
+        .list__title{
+            grid-column: 1 / 3;
+            @include mixin.screenSize(mob)
+            {
+               grid-column: 1 / 3;
+            }
+        }
+        .list__full-link{
+            grid-column: 3 / 4;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: end;
+            @include mixin.screenSize(mob)
+            {
+                display: none;
+                
+            }
+        }
+    }
+}

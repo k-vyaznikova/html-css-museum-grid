@@ -1,0 +1,24 @@
+@use "./../base/vars" as vars;
+
+.short-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    text-transform: lowercase;
+    gap: 10px;
+    padding-bottom: 15px;
+
+    .short-info__separator{
+        width: 5px;
+        height: 5px;
+        transform: rotate(45deg);
+        background-color: vars.$grey;
+    }
+    .short-info__price{
+        padding: 5px;
+        border: 1px solid vars.$red;
+    }
+    
+}

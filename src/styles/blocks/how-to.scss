@@ -1,0 +1,159 @@
+@use "./../base/vars" as vars;
+@use "./../base/mixin" as mixin;
+.how-to{
+    margin-top: 70px 0 100px 0;
+    background-color: vars.$white;
+    padding: 70px 0;
+
+    .how-to__item{
+        display: grid;
+        grid-template-columns: repeat(16, 1fr);
+        margin-top: 90px;
+        .how-to__item-inner{
+            box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.15);
+            background-color: vars.$white;
+            padding: 40px 0 40px 0px;
+            border-top: 5px solid vars.$black;
+            grid-column: 1 / 14;
+            display: grid;
+            grid-template-columns: repeat(13, 1fr);
+            position: relative;
+
+            
+            .how-to__number-container{
+                grid-column: 4 / 5;
+                position: relative;
+                .how-to__number{
+                    position: absolute;
+                    z-index: 2;
+                    left: 10px;
+
+                    &--1{
+                        top: -75px;
+                    } 
+                    &--2{
+                        top: -100px;
+                    } 
+                    &--3{
+                        top: -75px;
+                    }    
+                }
+            }
+            
+
+            .how-to__img{
+                width: 126px;
+                height: 126px;
+                background-color: vars.$grey;
+                grid-column: 5 / 7;
+            }
+            .how-to__text{
+                grid-column: 7 / 10;
+                font-size: 26px;
+                line-height: 1.1538;
+            }
+
+        }
+
+        .how-to__item-inner--even{
+            box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.15);
+            background-color: vars.$white;
+            padding: 40px 0 40px 0px;
+            border-top: 5px solid vars.$black;
+            grid-column: -1 / -14;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+
+            .how-to__number-container{
+                grid-column: 1 / 2;
+
+                
+            }
+            .how-to__img{
+                width: 126px;
+                height: 126px;
+                background-color: vars.$grey;
+                grid-column: 2 / 4;
+            }
+            .how-to__text{
+                grid-column: 4 / 7;
+                font-size: 26px;
+                line-height: 1.1538;
+            }
+
+        }
+        
+
+
+    }
+}
+
+
+@include mixin.screenSize(mob){ 
+    .how-to{
+        .how-to__item{
+            .how-to__item-inner{
+                grid-column: 1 / 17;
+                display: grid;
+                grid-template-columns: repeat(16, 1fr);
+                .how-to__number-container{
+                    position: relative;
+                    grid-column: 4 / 8;
+                    .how-to__number{
+                        position: relative;
+                        &--1{
+                            top: unset;
+                        } 
+                        &--2{
+                            top: -25px;
+                        } 
+                        &--3{
+                            top: unset;
+                        }  
+                    }
+                }
+                
+                .how-to__img{
+                    grid-column: 8 / 10;
+                }
+                .how-to__text{
+                    margin-top: 20px;
+                    grid-column: 4 / 14;
+                    text-align: center;
+                }
+            }
+        } 
+    } 
+
+
+    .how-to__item-inner--even{
+        .how-to__item-inner{
+            .how-to__number-container{
+                position: relative;
+                grid-column: 4 / 8;
+                .how-to__number{
+                    position: relative;
+                    &--1{
+                        top: unset;
+                    } 
+                    &--2{
+                        top: -25px;
+                    } 
+                    &--3{
+                        top: unset;
+                        }     
+                }
+                .how-to__img{
+                    grid-column: 8 / 10;
+                }
+                .how-to__text{
+                    margin-top: 20px;
+                    grid-column: 4 / 14;
+                    text-align: center;
+                }
+            }
+
+        }
+    } 
+
+}          

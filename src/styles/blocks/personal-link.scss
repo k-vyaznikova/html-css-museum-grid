@@ -1,0 +1,24 @@
+@use "./../base/vars" as vars;
+@use "./../base/mixin" as mixin;
+.personal-link{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    .personal-link__img{
+        width: 30px;
+        height: 30px;
+
+        background: url("/public/img/header/person.svg") center center no-repeat;
+    }
+    .personal-link__name{
+        font-size: 16px;
+        line-height: 1.1875;
+        text-transform: uppercase;
+        @include mixin.screenSize(mobtablet)
+        {
+            display: none;
+        }    
+    }
+}

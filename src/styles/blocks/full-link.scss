@@ -1,0 +1,8 @@
+@use "./../base/vars" as vars;
+.full-link{
+    line-height: 1.1667;
+    font-size: 24px;
+    padding: 10px;
+    font-family: "Poiret One", sans-serif;
+    border: 1px solid vars.$black;
+}

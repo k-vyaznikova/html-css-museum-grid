@@ -1,0 +1,35 @@
+@use "./../base/vars" as vars;
+@use "./../base/mixin" as mixin;
+.title{
+    font-size: 60px;
+    line-height: 1.1667;
+    font-weight: normal;
+    display: inline-block;
+    padding-left: 100px;
+    position: relative;
+
+    @include mixin.screenSize(mob){ 
+        font-size: 40px;
+        padding-left: 20px;
+    }
+    
+    &::before{
+        content: "";
+        display: block;
+        width:100%;
+        height: 3px;
+        background-color: vars.$red;
+        position: absolute;
+        top: 67px;
+        left:0;
+        @include mixin.screenSize(mob){ 
+            top: 52px;
+        }
+    }
+
+    &--to-line::before{
+      @include mixin.screenSize(mob){ 
+            top: 104px;
+        }  
+    }
+}

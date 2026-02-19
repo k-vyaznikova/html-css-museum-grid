@@ -1,0 +1,19 @@
+$small: 576px;
+$large: 1280px;
+
+
+@mixin screenSize($media) {
+  @if $media == mob {
+    @media only screen and (max-width: $small) { @content; }
+  }
+  @else if $media == tablet {
+    @media only screen and (min-width: ($small + 1)) and (max-width: ($large - 1)) { @content; }
+  }
+  @else if $media == mobtablet {
+    @media only screen and (max-width: ($large - 1)) { @content; }
+  }
+  @else if $media == wide {
+    @media only screen and (min-width: $large) { @content; }
+  }
+}
+

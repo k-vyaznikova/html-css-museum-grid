@@ -1,0 +1,49 @@
+@use "./vars" as vars;
+
+body{
+    font-size: 15px;
+    line-height: 1.2;
+    font-family: Montserrat, sans-serif;
+    color: vars.$black;
+    background-color: vars.$add-white;
+    
+}
+
+body.for-menu{
+    height: 100vh;
+    overflow: hidden;
+}
+
+a{
+    color: vars.$black;
+}
+.container{
+   max-width: 1110px;
+   margin-left: auto;
+   margin-right: auto; 
+   padding: 0 15px;
+}
+
+
+p{
+    font-size: 15px;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+
+p + p {
+    margin-top: 10px;
+}
+
+
+div{
+    box-sizing: border-box;
+}
+
+.none{
+    display: none;
+}
+
+h1, h2, h3, h4, h5, h6, .title, .highlight{
+    font-family: "Poiret One", sans-serif;
+}

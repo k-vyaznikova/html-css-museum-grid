@@ -1,0 +1,21 @@
+@use "./../base/vars" as vars;
+.button{
+    font-family: "Poiret One", sans-serif;
+    line-height: 1.1818;
+    font-size: 18px;
+    background-color: vars.$red;
+    color: vars.$white;
+    height: 46px;
+    padding: 10px 25px;
+    box-sizing: border-box;
+    display: inline-block;
+    text-align: center;
+    &--big{
+        font-size: 22px;
+    }
+    &--wide{
+        width: 100%;
+    }
+}
+
+

@@ -1,0 +1,38 @@
+
+@use "./../base/vars" as vars;
+@use "./../base/mixin" as mixin;
+.header{
+    padding: 15px 0 20px 0;
+    .header__row{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        .header__logo{
+            width: 65px;
+            height: 36px;
+        }
+
+        .navigation{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 20px;
+            .header__search{
+                width:27px;
+                height: 27px;
+                margin-top: 6px;
+                cursor: pointer;
+                background: url("/public/img/header/lense.svg") center center no-repeat;
+                background-size: 95%;
+                @include mixin.screenSize(mob)
+                {
+                    display: none;
+                }
+
+            }
+        }
+        
+    }
+
+    
+}

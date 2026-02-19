@@ -1,0 +1,46 @@
+@use "./../base/vars" as vars;
+.subscribe-form{
+    position: relative;
+    .subscribe-form__text{
+        margin-bottom: 40px;
+        line-height: 1.1865;
+
+    }
+    .subscribe-form__decor{
+        position: absolute;
+        height: 0;
+        width: 0;
+        border-top: 53px solid vars.$red;
+        border-left: 11px solid transparent;
+        border-right: 11px solid transparent;
+        top: 25px;
+        right: 15px;
+        transform: rotate(52deg);
+
+    }
+    .subscribe-form__label{
+        border: 1px solid vars.$white;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        .subscribe-form__input{
+            border: none;
+            background-color: vars.$white;
+            height: 40px;
+            box-sizing: border-box;
+            padding: 10px 15px;
+            flex-grow: 1;
+            &::placeholder{
+                color: vars.$grey;
+            }
+        }
+        .subscribe-form__send{
+            background-color: vars.$black;
+            color: vars.$white;
+            height: 40px;
+            width: 120px;
+            text-align: center;
+
+        }
+    }
+}
